@@ -41,14 +41,9 @@ env/
 .DS_Store
 Thumbs.db
 
-# Logs
 *.log
 logs/
 
-
-temp_audio/
-*.m4a
-*.tmp
 
 
 *.mp4
