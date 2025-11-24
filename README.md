@@ -16,9 +16,7 @@ video_cutter/
 │   │   ├── ai_analyzer.py
 │   │   ├── video_cutter.py
 │   │   ├── video_processor.py
-│   │   └── utils.py
-│   ├── n8n_integration.py
-│   ├── social_uploader.py
+│       └── utils.py
 ├── config.py
 ├── input_videos/
 ├── temp_audio/
