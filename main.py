@@ -6,7 +6,7 @@ from src.video_processor.video_processor import VideoProcessor
 from src.video_processor.video_cutter import VideoCutter
 from config import Config
 
-type_content = "comedy"
+type_content = "political"
 
 def run_service():
     """Запускаем весь pipeline и выводим статистику"""
@@ -23,7 +23,7 @@ def run_service():
 
     try:
         print("\n📊 Этап 1: AI анализ видео:")
-        processor = VideoProcessor("comedy")
+        processor = VideoProcessor(type_content)
 
         results = processor.process_all_videos(
             max_gap=config.MAX_GAP,
